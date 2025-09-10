@@ -1,0 +1,67 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "地图"
+			}
+		},
+		{
+			"path": "pages/create-event/create-event",
+			"style": {
+				"navigationBarTitleText": "发布新活动"
+			}
+		},
+		{
+			// 【新增】手动为你注册 profile 页面
+			"path": "pages/profile/profile",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path" : "pages/my-activities/my-activities",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/activity-detail/activity-detail",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	
+	// 【新增】完整的 tabBar 配置
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#007AFF",
+		"backgroundColor": "#FFFFFF",
+		"borderStyle": "black",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"iconPath": "/static/event.png",
+				"selectedIconPath": "/static/event.png",
+				"text": "首页"
+			},
+			{
+				"pagePath": "pages/profile/profile",
+				"iconPath": "/static/event.png",
+				"selectedIconPath": "/static/event.png",
+				"text": "我的"
+			}
+		]
+	},
+	
+	"uniIdRouter": {}
+}

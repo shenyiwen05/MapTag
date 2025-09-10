@@ -1,0 +1,15 @@
+### 创建一个新的活动
+POST http://localhost:3000/events
+Content-Type: application/json
+
+{
+  "title": "新天地桌游吧组队",
+  "creator": "桌游大师",
+  "details": "今晚狼人杀，还差两人！",
+  "latitude": 30.25,
+  "longitude": 120.18
+}
+
+###
+### 获取所有活动
+GET http://localhost:3000/events
